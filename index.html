@@ -1,1 +1,14 @@
-print("Hi,welcome to rapter!")
+<!-- HTML: Create the button -->
+<button id="myButton">Explore raptor</button>
+<p id="statusText">Waiting for click...</p>
+
+<script>
+  // JavaScript: Detect the button press
+  const button = document.getElementById("myButton");
+  const statusText = document.getElementById("statusText");
+
+  button.addEventListener("click", function() {
+    statusText.textContent = "Button was pressed!";
+    console.log("Button clicked!");
+  });
+</script>
